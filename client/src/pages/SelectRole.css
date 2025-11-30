@@ -1,0 +1,100 @@
+/* Select Role Page Styles */
+.role-wrapper {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f5f7fa;
+}
+
+.role-container {
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  background: #fff;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.5s ease;
+}
+
+.role-container h2 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a6e3e;
+}
+
+.role-subtitle {
+  margin-top: 0;
+  margin-bottom: 32px;
+  font-size: 15px;
+  color: #666;
+}
+
+/* Role Selection Buttons Box */
+.role-box {
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Buttons */
+.role-box button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  background: #f0f0f0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.role-box button:hover {
+  background: #43a047;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(67, 160, 71, 0.3);
+  border-color: #43a047;
+}
+
+.role-box button:active {
+  transform: translateY(0);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .role-container {
+    padding: 30px 20px;
+  }
+
+  .role-container h2 {
+    font-size: 24px;
+  }
+
+  .role-box button {
+    padding: 14px 18px;
+    font-size: 15px;
+  }
+}

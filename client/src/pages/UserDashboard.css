@@ -1,0 +1,170 @@
+/* User Dashboard Styles */
+.user-dashboard {
+  padding: 30px 20px;
+  background: #f5f7fa;
+  min-height: calc(100vh - 60px);
+  font-family: "Poppins", sans-serif;
+}
+
+.user-dashboard h1 {
+  font-size: 32px;
+  color: #1a6e3e;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #666;
+  font-size: 15px;
+}
+
+/* Add New Item Button */
+.add-item-btn {
+  display: block;
+  margin: 0 auto 30px;
+  background: #43a047;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(67, 160, 71, 0.2);
+}
+
+.add-item-btn:hover {
+  background: #2e7d32;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(67, 160, 71, 0.3);
+}
+
+/* Items List */
+.items-list {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Item Card */
+.item-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #43a047;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.item-card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1a6e3e;
+  font-weight: 600;
+}
+
+.item-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.item-card-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Status Badge */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  display: inline-block;
+}
+
+/* Status Colors */
+.status.pending {
+  background: #ffb300;
+  color: #fff;
+}
+
+.status.accepted {
+  background: #2196f3;
+  color: #fff;
+}
+
+.status.rejected {
+  background: #f44336;
+  color: #fff;
+}
+
+.status.completed {
+  background: #4caf50;
+  color: #fff;
+}
+
+/* Invoice Button */
+.btn-invoice {
+  padding: 8px 16px;
+  background: #4a4aff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-invoice:hover {
+  background: #3333ff;
+  transform: translateY(-1px);
+}
+
+/* Empty State */
+.items-list > p {
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+  padding: 40px 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .user-dashboard {
+    padding: 20px 15px;
+  }
+
+  .user-dashboard h1 {
+    font-size: 26px;
+  }
+
+  .items-list {
+    gap: 12px;
+  }
+
+  .item-card {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,321 @@
+/* 🌿 RecyclingForm.css */
+
+.recycle-container {
+  max-width: 750px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 50px;
+  box-shadow: 0 10px 30px rgba(76, 175, 80, 0.15);
+  font-family: "Poppins", sans-serif;
+  color: #1b5e20;
+  animation: fadeIn 0.8s ease;
+}
+
+.recycle-container h1 {
+  font-size: 2.2rem;
+  color: #2e7d32;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #558b2f;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+/* form structure */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* waste type section */
+h3 {
+  color: #33691e;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* waste grid layout */
+.waste-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* waste type cards */
+.waste-card {
+  background: #f1f8e9;
+  border-radius: 14px;
+  padding: 18px 10px;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.waste-card .icon {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.waste-card h4 {
+  font-size: 1rem;
+  color: #2e7d32;
+  margin-bottom: 4px;
+}
+
+.waste-card p {
+  font-size: 0.85rem;
+  color: #558b2f;
+}
+
+/* active waste card */
+.waste-card.active {
+  border: 2px solid #43a047;
+  background: #e8f5e9;
+  box-shadow: 0 4px 10px rgba(67, 160, 71, 0.2);
+  transform: scale(1.05);
+}
+
+/* input fields */
+label {
+  font-weight: 600;
+  color: #33691e;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* location button */
+.location-btn {
+  background: linear-gradient(135deg, #66bb6a 0%, #43a047 100%);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(67, 160, 71, 0.3);
+}
+
+.location-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #43a047 0%, #2e7d32 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(67, 160, 71, 0.4);
+}
+
+.location-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.location-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: #a5d6a7;
+}
+
+/* coordinates display */
+.coordinates-display {
+  background: #e8f5e9;
+  border-left: 4px solid #43a047;
+  padding: 10px 14px;
+  margin-top: 8px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #2e7d32;
+  font-weight: 500;
+  animation: slideIn 0.3s ease;
+}
+
+/* map preview */
+.map-preview {
+  margin-top: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(67, 160, 71, 0.2);
+  animation: slideIn 0.3s ease;
+}
+
+.map-preview iframe {
+  display: block;
+  width: 100%;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+input[type="text"],
+input[type="datetime-local"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #a5d6a7;
+  background: #f9fff9;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #43a047;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+/* upload box */
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #a5d6a7;
+  border-radius: 12px;
+  padding: 25px;
+  background: #f1f8e9;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.upload-box span {
+  font-size: 2rem;
+}
+
+.upload-box p {
+  font-size: 0.9rem;
+  color: #558b2f;
+  margin-top: 10px;
+}
+
+.upload-box:hover {
+  border-color: #43a047;
+  background: #e8f5e9;
+}
+
+/* text area */
+textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* submit button */
+.submit-btn {
+  background-color: #43a047;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #2e7d32;
+  transform: scale(1.05);
+}
+
+/* animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .recycle-container {
+    padding: 30px 20px;
+    margin: 40px auto;
+  }
+
+  .recycle-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .waste-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .waste-card {
+    padding: 14px 8px;
+  }
+
+  .waste-card h4 {
+    font-size: 0.9rem;
+  }
+
+  .waste-card p {
+    font-size: 0.8rem;
+  }
+
+  .location-btn {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .recycle-container {
+    padding: 25px 15px;
+    margin: 30px auto;
+  }
+
+  .recycle-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .waste-grid {
+    grid-template-columns: 1fr;
+  }
+
+  input[type="text"],
+  input[type="datetime-local"],
+  textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .submit-btn {
+    padding: 12px 24px;
+    font-size: 1rem;
+  }
+}

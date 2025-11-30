@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.eaf04626.css",
+    "main.js": "/static/js/main.f5f609e4.js",
+    "static/js/453.2b8e617c.chunk.js": "/static/js/453.2b8e617c.chunk.js",
+    "static/media/recycle-family.png": "/static/media/recycle-family.208c6917a21c29b34d66.png",
+    "static/media/recycle-bg.jpg": "/static/media/recycle-bg.646ff7a72a08a29c18c7.jpg",
+    "index.html": "/index.html",
+    "main.eaf04626.css.map": "/static/css/main.eaf04626.css.map",
+    "main.f5f609e4.js.map": "/static/js/main.f5f609e4.js.map",
+    "453.2b8e617c.chunk.js.map": "/static/js/453.2b8e617c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eaf04626.css",
+    "static/js/main.f5f609e4.js"
+  ]
+}

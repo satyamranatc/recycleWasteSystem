@@ -1,0 +1,174 @@
+/* Company Dashboard Styles */
+.company-dashboard {
+  padding: 30px 20px;
+  background: #f5f7fa;
+  min-height: calc(100vh - 60px);
+  font-family: "Poppins", sans-serif;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dash-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
+
+/* Card Containers */
+.dash-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.dash-card:hover {
+  transform: translateY(-3px);
+}
+
+.dash-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Request Item Box */
+.req-item {
+  background: #f9fafb;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #eee;
+}
+
+.req-item p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Completed list */
+.completed-item {
+  background: #e7ffe8;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin: 6px 0;
+  border-left: 4px solid #28c76f;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 10px;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+/* Button Styles */
+.btn-accept {
+  background: #4caf50;
+  color: white;
+  margin-right: 8px;
+}
+
+.btn-accept:hover {
+  background: #43a047;
+}
+
+.btn-reject {
+  background: #f44747;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #d63232;
+}
+
+.btn-blue {
+  background: #2b6ef3;
+  color: white;
+}
+
+.btn-blue:hover {
+  background: #245ad0;
+}
+
+.btn-green {
+  background: #28c76f;
+  color: white;
+}
+
+.btn-green:hover {
+  background: #22af60;
+}
+
+.dash-card button {
+  margin-top: 12px;
+  width: 100%;
+}
+
+/* Inventory Section Button */
+.dash-card:last-child button {
+  background: #ffb300;
+  color: #fff;
+}
+
+.dash-card:last-child button:hover {
+  background: #e69a00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .company-dashboard {
+    padding: 20px 15px;
+  }
+
+  .dash-title {
+    font-size: 24px;
+  }
+
+  .dashboard-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .company-dashboard {
+    padding: 15px 10px;
+  }
+
+  .dash-card {
+    padding: 16px;
+  }
+
+  .req-item {
+    padding: 12px;
+  }
+}
+
+.btn-invoice {
+  background: #4a4aff;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 8px;
+}
+.btn-invoice:hover { background: #3333ff; }
